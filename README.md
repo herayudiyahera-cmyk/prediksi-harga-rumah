@@ -20,3 +20,6 @@ Aplikasi web berbasis Streamlit untuk memprediksi estimasi harga rumah (dalam ju
 1. Instal dependensi:
    ```bash
    pip install -r requirements.txt
+
+## Tautan Aplikasi Online
+- Streamlit Community Cloud: https://prediksi-harga-rumah-demo.streamlit.app
