@@ -1,5 +1,5 @@
 streamlit
-pandas==<versi_colab>
-numpy==<versi_colab>
-scikit-learn==<versi_colab>
-joblib==<versi_colab>
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
